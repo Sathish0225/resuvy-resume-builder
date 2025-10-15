@@ -350,14 +350,20 @@ export function RightPanel({ data }: PreviewProps) {
   };
 
   const renderGeneralSection = (key: string) => {
-    if (data[key].length === 0 || !visibility[key]) return null;
+    const sectionData = data[key as keyof CVData] || [];
+    if (
+      !Array.isArray(sectionData) ||
+      sectionData.length === 0 ||
+      !visibility[key]
+    )
+      return null;
 
     return (
       <section key={key} className="mb-6 animate-fade-in">
         <h3 className={template.sectionTitleStyle}>{titles[key]}</h3>
         <div className={template.sectionContentStyle}>
           <div className="space-y-3">
-            {data[key].map((item: any) => (
+            {sectionData.map((item: any) => (
               <div key={item.id} className="cv-skill">
                 <h4 className="font-medium">{item.title}</h4>
                 <p className="text-sm text-gray-700 mt-1">{item.details}</p>
