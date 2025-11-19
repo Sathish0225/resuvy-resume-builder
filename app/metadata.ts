@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     "PDF resume maker",
     "job application tool",
   ],
-  authors: [{ name: "Sathishkumar Ranganathan", url: "https://mithran.dev" }],
+  authors: [
+    { name: "Sathishkumar Ranganathan", url: "https://skportfolio.dev" },
+  ],
   creator: "Sathishkumar Ranganathan",
   icons: {
     icon: [

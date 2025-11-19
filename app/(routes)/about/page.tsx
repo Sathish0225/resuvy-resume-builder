@@ -142,7 +142,7 @@ export default function AboutPage() {
                     className="flex items-center gap-2 hover:scale-105 transition-transform"
                   >
                     <a
-                      href="https://mithran.dev"
+                      href="https://skportfolio.dev"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
